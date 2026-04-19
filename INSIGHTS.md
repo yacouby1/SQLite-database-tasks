@@ -1,0 +1,8 @@
+- When looking at the top 5 customers, it’s pretty obvious that a small group of people are responsible for a big portion of the total revenue. For example, Jacob Foster spent over 8700, which is way higher than most others.
+- There’s also a noticeable gap between the top two customers and the rest. It kind of shows that spending isn’t evenly spread out, and a few customers are really driving most of the sales.
+- For product categories, Electronics clearly stands out the most. It brings in way more revenue than any other category, even more than double what Furniture makes.
+- On the other hand, Grocery and Stationery barely contribute much to the total revenue. Compared to Electronics, they’re really low, which could mean those products just aren’t as popular or maybe they’re cheaper.
+- For employees, the results only show people who are making more than their department’s average salary. So basically, these are the higher-paid employees within each department.
+- It was interesting seeing that the IT department had the highest paid employee. That might mean tech-related jobs are just paid more compared to others.
+- Looking at loyalty, Tampa showed up as the city with the most Gold customers. Even though it’s just one city here, it still suggests there’s a stronger group of loyal customers there.
+- Overall, the data shows that revenue and customer value aren’t evenly distributed. Instead, they’re concentrated in certain categories, a few high-spending customers, and specific locations.

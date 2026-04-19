@@ -1,0 +1,11 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "sqlite-db",
+            "database": "${workspaceFolder:sqllite-challenge}/bais_sqlite_lab.db"
+        }
+    ]
+}
